@@ -14,7 +14,7 @@
     },
     "MetaballsLava (Desktop WSL2)": {
       "commandName": "WSL2",
-      "commandLineArgs": "{ProjectDir}/bin/Debug/net10.0-desktop/MetaballsLava.dll",
+      "commandLineArgs": "{ProjectDir}/bin/Debug/net11.0-desktop/MetaballsLava.dll",
       "distributionName": "",
       "compatibleTargetFramework": "desktop"
     }

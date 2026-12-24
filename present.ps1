@@ -23,7 +23,7 @@ $root = $PSScriptRoot
 $order = Get-Content (Join-Path $root 'showcase-order.json') -Raw | ConvertFrom-Json
 $total = $order.Count
 
-function Exe($name) { Join-Path $root "demos/$name/$name/bin/$Config/net10.0-desktop/$name.exe" }
+function Exe($name) { Join-Path $root "demos/$name/$name/bin/$Config/net11.0-desktop/$name.exe" }
 function Ensure($name) {
   if (-not (Test-Path (Exe $name))) {
     Write-Host "  building $name ($Config)..." -ForegroundColor DarkGray

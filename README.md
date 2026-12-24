@@ -177,8 +177,8 @@ Classic vector Asteroids reborn in SkiaSharp: a glowing triangular ship blasting
 
 Every app is a **blank**, **Fluent**, single-project Uno Platform app:
 
-- **`Uno.Sdk 6.7.0-dev.99`** (latest dev) pinned in `global.json`.
-- Retargeted to stable **SkiaSharp `4.148.0`** via one MSBuild property - `<SkiaSharpVersion>4.148.0</SkiaSharpVersion>` - which retargets Uno's whole managed SkiaSharp group. No per-package pinning, no CPM edits.
+- **`Uno.Sdk 7.2.0-dev.6`** (a dev build) pinned in `global.json`, on **.NET 11**.
+- Stable **SkiaSharp `4.158.1`** comes with `Uno.Sdk`, so there is no version to pin. The `Skia` Uno feature says the app draws with SkiaSharp.
 - Drawing via **`SKCanvasElement`** (`using Uno.WinUI.Graphics2DSK;`): subclass it, override `RenderOverride(SKCanvas, Size)`, drive a 60 fps `DispatcherTimer` + `Invalidate()`. It draws on the same hardware-accelerated Skia surface as the app - no buffer copy.
 - Pointer via a hit-testable `Grid`; keyboard via focused `KeyDown`/`KeyUp`. Several demos use **SKSL runtime shaders** (`SKRuntimeEffect`).
 - Each desktop app also supports a headless **`--thumb <path>`** mode (used for the gallery thumbnails and as a build smoke-test).

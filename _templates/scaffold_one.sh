@@ -8,7 +8,7 @@ PROJDIR="$APPDIR/$NAME"
 LOWER=$(echo "$NAME" | tr '[:upper:]' '[:lower:]')
 
 if [ ! -f "$APPDIR/$NAME.sln" ]; then
-  dotnet new unoapp -o "$APPDIR" -n "$NAME" -preset blank -tfm net10.0 -platforms desktop -theme fluent -markup xaml -skip --no-update-check >/dev/null 2>&1
+  dotnet new unoapp -o "$APPDIR" -n "$NAME" -preset blank -tfm net11.0 -platforms desktop -theme fluent -markup xaml -skip --no-update-check >/dev/null 2>&1
 fi
 
 cp "$T/global.json" "$APPDIR/global.json"

@@ -15,7 +15,7 @@
                  CharacterSpacing="320" />
       <TextBlock Text="Fun with SkiaSharp" FontSize="42" FontWeight="Bold" Foreground="#EEF1FB" />
       <TextBlock Foreground="#9AA3C0" TextWrapping="Wrap" MaxWidth="820" HorizontalAlignment="Left"
-                 Text="Nineteen demos drawing through SKCanvasElement on SkiaSharp 4.148.0. Tap a tile to run it live, then Back to pick another." />
+                 Text="Nineteen demos drawing through SKCanvasElement on SkiaSharp 4.158.1. Tap a tile to run it live, then Back to pick another." />
     </StackPanel>
 
     <GridView Grid.Row="1" x:Name="Tiles"
