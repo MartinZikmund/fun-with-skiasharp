@@ -22,7 +22,7 @@ $root = Join-Path $PSScriptRoot 'demos'
 $demos = Get-ChildItem $root -Directory | Where-Object { Test-Path (Join-Path $_.FullName "$($_.Name)/$($_.Name).csproj") } | Select-Object -ExpandProperty Name | Sort-Object
 
 function Get-Proj($name) { Join-Path $root "$name/$name/$name.csproj" }
-function Get-Exe($name)  { Join-Path $root "$name/$name/bin/Debug/net10.0-desktop/$name.exe" }
+function Get-Exe($name)  { Join-Path $root "$name/$name/bin/Debug/net11.0-desktop/$name.exe" }
 
 function Build($name) {
   Write-Host "Building $name ..." -ForegroundColor Cyan
